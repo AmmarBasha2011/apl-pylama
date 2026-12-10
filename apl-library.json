@@ -3,7 +3,7 @@
  "package": "pylama",
  "version": "1.0.0",
  "title": "مكتبة pylama للغة APL",
- "description": "مكتبة pylama للغة APL. كلمات عربية للغة APL تلف حزمة pylama.",
+ "description": "تدقيق جودة شيفرة بايثون بأسماء عربية: المدقّقات والإعدادات والأخطاء.",
  "entry": "pylama_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
